@@ -1,0 +1,9 @@
+{
+	"servers": {
+		"todo-api": {
+			"url": "https://apim2basicv1.azure-api.net/echo-mcp/sse",
+			"type": "http"
+		}
+	},
+	"inputs": []
+}

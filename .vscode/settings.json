@@ -1,0 +1,9 @@
+{
+    "chat.mcp.serverSampling": {
+        "aca-scaling/.vscode/mcp.json: todo-api": {
+            "allowedModels": [
+                "copilot/gpt-4.1"
+            ]
+        }
+    }
+}
